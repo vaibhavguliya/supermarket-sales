@@ -1,0 +1,7 @@
+Model,MAE,MSE,RMSE,R2 Score
+Artificial Neural Network (ANN),6.592,71.697,8.467,0.9987
+Random Forest Regressor,6.317,102.736,10.136,0.9982
+Support Vector Regressor,17.404,806.589,28.401,0.9857
+Decision Tree Regressor,21.472,840.199,28.986,0.9852
+Linear Regression,54.785,5261.752,72.538,0.907
+KNN Regressor,84.545,12120.583,110.094,0.7858
